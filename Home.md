@@ -1,1 +1,1 @@
-Welcome to the opentripplanner-pojos wiki!
+Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices. This project is for legacy OTP servers that don't have a serverInfo() REST API method - http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html - which is for OTP server tags 0.8.0 and lower. Versions 0.9.0 and higher should use the versioned OTP POJO projects.
