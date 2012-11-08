@@ -4,6 +4,8 @@ Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server res
 
 This project is used by [OpenTripPlanner for Android mobile app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), as well as the test project [OTP Java Client](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki/).
 
+While it's mainly designed for Android, with some modifications other Java-based client platforms can use it as well.
+
 ### CUTR Release Process
 
 We've set up a repository to hold the artifacts from this project as a Gihub project - [cutr-mvn-repo](https://github.com/CUTR-at-USF/cutr-mvn-repo).
