@@ -45,6 +45,24 @@ All dependencies are managed via Maven.
 
 Note that this project uses [Lombak](http://projectlombok.org/features/index.html) to auto-generate getter and setter methods, so you'll need to follow the process defined [here](http://projectlombok.org/features/index.html) to install Lombak into your Eclipse instance.
 
+### Adding new OTP server versions
+
+To support unlisted OTP versions that don't currently work with this project, we'll need to add/edit OTP objects from the [main OTP server project](https://github.com/openplans/OpenTripPlanner/wiki).
+
+We're structuring the package names as follows:
+
+* org.opentripplanner.<VERSION>.*
+
+For example, objects that come from the v0.9.2-SNAPSHOT OTP server release are in the package:
+
+* org.opentripplanner.v092snapshot.api.model
+* org.opentripplanner.v092snapshot.common.model
+...
+
+Existing classes in the org.opentripplanner.api.* and other packages that don't contain version numbers are from version 0.8.0 or below, when [the serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) didn't exit.  To cut down on object bloat in the POJOs project, we should try to reuse classes from these main packages before adding new classes to <VERSION> packages.
+
+We suggest testing if your OTP server API works with these POJOs by using the [OTP-Java-Client Android project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki).
+
 ### CUTR Release Process
 
 We've set up a repository to hold the artifacts from this project as a Gihub project - [cutr-mvn-repo](https://github.com/CUTR-at-USF/cutr-mvn-repo).
