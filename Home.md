@@ -9,7 +9,14 @@ While it's mainly designed for Android, with some modifications other Java-based
 ### Server versioning
 This repository holds objects for multiple versions of OTP server deployments. 
 
-For OTP servers version 0.9.0 and higher, OTP Server versions can be determined via the [serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) of your server, which will return a response that looks like:
+For OTP servers version 0.9.0 and higher, OTP Server versions can be determined via the [serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) of your server.
+
+For example, the HTTP request:
+~~~
+http://rtp.trimet.org/opentripplanner-api-webapp/ws/serverinfo
+~~~
+
+...will return a response that looks like:
 
 ~~~
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
