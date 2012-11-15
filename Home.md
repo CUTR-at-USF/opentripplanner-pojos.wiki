@@ -61,7 +61,7 @@ For example, objects that come from the v0.9.2-SNAPSHOT OTP server release are i
 
 Existing classes in the org.opentripplanner.api.* and other packages that don't contain version numbers are from version 0.8.0 or below, when [the serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) didn't exit.  To cut down on object bloat in the POJOs project, we should try to reuse classes from these main packages before adding new classes to <VERSION> packages.
 
-We suggest testing if your OTP server API works with these POJOs by using the [OTP-Java-Client Android project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki).
+We suggest testing if your OTP server API works with these POJOs by using the [OTP-Java-Client Android project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki), which makes a quick request to a hard-coded (by you) URL and says if the request passes or failed.
 
 ### CUTR Release Process
 
