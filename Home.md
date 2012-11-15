@@ -1,10 +1,36 @@
-Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices. This project is for legacy OTP servers that don't have a [serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html), which is for OTP server tags 0.8.0 and lower. Versions 0.9.0 and higher should use the versioned OTP POJO projects - TODO.
+Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices.
 
 ### Use of this project
 
 This project is used by [OpenTripPlanner for Android mobile app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), as well as the test project [OTP Java Client](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki/).
 
 While it's mainly designed for Android, with some modifications other Java-based client platforms can use it as well.
+
+### Server versioning
+This repository holds objects for multiple versions of OTP server deployments. 
+
+For OTP servers version 0.9.0 and higher, OTP Server versions can be determined via the [serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) of your server, which will return a response that looks like:
+
+~~~
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<serverInfo>
+    <serverVersion>
+        <version>0.9.1-SNAPSHOT</version>
+        <major>0</major>
+        <minor>9</minor>
+        <incremental>1</incremental>
+        <qualifier>SNAPSHOT</qualifier>
+        <commit>de91d05ef4bff7d22ef0b3bec8991625b3b2c797</commit>
+    </serverVersion>
+    <cpuName>Intel(R) Xeon(R) CPU X5660  @ 2.80GHz</cpuName>
+    <nCores>24</nCores>
+</serverInfo>
+~~~
+
+This project supports the following OTP server versions, so far:
+
+* v0.8.0 and lower - Legacy OTP servers that don't have a [serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html). Support will be spotty, since there may have been changes in the REST API over multiple versions, and we have no way to programmatically determine this.
+* v0.9.2-SNAPSHOT - As of ~Nov. 10, 2012.
 
 ### Building project
 
