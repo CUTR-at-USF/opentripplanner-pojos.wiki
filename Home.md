@@ -65,7 +65,7 @@ We suggest testing if your OTP server API works with these POJOs by using the [O
 
 You'll also need to strip the XML annotations and imports from the OTP server classes, since they aren't supported by Android ([more here](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Parsing-JSON-and-XML-on-Android)).
 
-To help with this, we include an Ant script, `commentOutXmlAnnotations.xml`, which will comment out all the XML annotations and imports from the OTP server files.  Right-click on the file in Eclipse, and then select "Run As->Ant Build", and this will process all .java files in all project subdirectories.  See [here](http://stackoverflow.com/questions/12302902/use-jaxb-xjc-generated-classes-in-android/13384031#13384031) more details on the Ant script.  After commenting out these items, you're on your own for making the classes compatible with Android.
+To help with this, we include an Ant script, `commentOutXmlAnnotations.xml`, which will comment out all the XML annotations and imports from the OTP server files.  Right-click on the file in Eclipse, and then select "Run As->Ant Build", and this will process all .java files in all project subdirectories.  See [here](http://stackoverflow.com/questions/12302902/use-jaxb-xjc-generated-classes-in-android/13384031#13384031) more details on the Ant script.  After commenting out these items, you're on your own for making the classes compatible with Android and Jackson - it will probably take some trial-and-error to make them work.
 
 ### CUTR Release Process
 
