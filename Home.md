@@ -53,7 +53,7 @@ We're structuring the package names as follows:
 
 * org.opentripplanner.VERSIONNUMBER.*
 
-For example, objects that come from the v0.9.2-SNAPSHOT OTP server release are in the package:
+For example, objects that come from the v0.9.2-SNAPSHOT OTP server release are in the packages:
 
 * org.opentripplanner.v092snapshot.api.model
 * org.opentripplanner.v092snapshot.common.model
