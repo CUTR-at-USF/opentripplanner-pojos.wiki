@@ -1,4 +1,4 @@
-Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices.
+Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices using [Jackson](http://wiki.fasterxml.com/JacksonHome).
 
 ### Use of this project
 
@@ -62,6 +62,10 @@ For example, objects that come from the v0.9.2-SNAPSHOT OTP server release are i
 Existing classes in the org.opentripplanner.api.* and other packages that don't contain version numbers are from version 0.8.0 or below, when [the serverInfo() REST API method](http://www.opentripplanner.org/apidoc/el_ns0_serverInfo.html) didn't exit.  To cut down on object bloat in the POJOs project, we should try to reuse classes from these main packages before adding new classes to <VERSION> packages.
 
 We suggest testing if your OTP server API works with these POJOs by using the [OTP-Java-Client Android project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki), which makes a quick request to a hard-coded (by you) URL and says if the request passes or failed.
+
+You'll also need to strip the XML annotations and imports from the OTP server classes, since they aren't supported by Android ([more here](https://github.com/CUTR-at-USF/SiriRestClient/wiki/Parsing-JSON-and-XML-on-Android)).
+
+To help with this, we include an Ant script, `commentOutXmlAnnotations.xml`, which will comment out all the XML annotations and imports from the OTP server files.  Right-click on the file in Eclipse, and then select "Run As->Ant Build", and this will process all .java files in all project subdirectories.  See [here](http://stackoverflow.com/questions/12302902/use-jaxb-xjc-generated-classes-in-android/13384031#13384031) more details on the Ant script.  After commenting out these items, you're on your own for making the classes compatible with Android.
 
 ### CUTR Release Process
 
