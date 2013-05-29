@@ -1,5 +1,7 @@
 Plain Old Java Objects (POJOs) used for deserializing OpenTripPlanner server responses on Android devices using [Jackson](http://wiki.fasterxml.com/JacksonHome).
 
+This code is licensed under the [L-GPL license](http://www.gnu.org/licenses/lgpl-3.0.txt) per the [main OTP project](https://github.com/openplans/OpenTripPlanner/wiki), as they are modified versions of classes contained in that project.
+
 ### Use of this project
 
 This project is used by [OpenTripPlanner for Android mobile app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), as well as the test project [OTP Java Client](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki/).
