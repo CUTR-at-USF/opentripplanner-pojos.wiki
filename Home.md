@@ -45,7 +45,7 @@ This project supports the following OTP server versions, so far:
 
 All dependencies are managed via Maven.
 
-Note that this project uses [Lombak](http://projectlombok.org/features/index.html) to auto-generate getter and setter methods, so you'll need to follow the process defined [here](http://projectlombok.org/features/index.html) to install Lombak into your Eclipse instance.
+Note that this project uses [Lombak](http://projectlombok.org/features/index.html) to auto-generate getter and setter methods, so you'll need to follow the process defined [here](https://projectlombok.org/setup/eclipse) to install Lombak into your Eclipse instance, or [here](https://projectlombok.org/setup/intellij) for IntelliJ.
 
 ### Adding new OTP server versions
 
