@@ -8,6 +8,10 @@ This project is used by [OpenTripPlanner for Android mobile app](https://github.
 
 While it's mainly designed for Android, with some modifications other Java-based client platforms can use it as well.
 
+For more details on using the library in your app, see the following opentripplanner-dev Google Group posts:
+* https://groups.google.com/forum/#!topic/opentripplanner-dev/m4tKSXvfwjQ
+* https://groups.google.com/d/msg/opentripplanner-dev/qZxG5Aw8M94/x776HDoTlJQJ
+
 ### Server versioning
 This repository holds objects for multiple versions of OTP server deployments. 
 
