@@ -4,7 +4,7 @@ This code is licensed under the [L-GPL license](http://www.gnu.org/licenses/lgpl
 
 ### Use of this project
 
-This project is used by [OpenTripPlanner for Android mobile app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), as well as the test project [OTP Java Client](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki/).
+This project is used by [OpenTripPlanner for Android mobile app](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki), [OneBusAway Android](https://github.com/OneBusAway/onebusaway-android), as well as the test project [OTP Java Client](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki/).
 
 While it's mainly designed for Android, with some modifications other Java-based client platforms can use it as well.
 
